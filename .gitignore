@@ -15,25 +15,25 @@ build/
 .venv/
 venv1/
 
-# Data & datasets
+# Data & datasets (large files should not be in git)
 *.zip
 data/
 datasets/
-
-# Model checkpoints and saved states
+PoisonSpot/src/data/
+PoisonSpot/src/saved_models/
+PoisonSpot/src/results/
+PoisonSpot/src/temp_folder/
 *.pth
 *.pt
 *.pkl
 *.pickle
 checkpoints/
 saved_models/
-checkpoint*
 temp_folder/
-results/
+runs/
 logs/
 *.csv
 *.json
-runs/
 
 # Streamlit
 .streamlit/
