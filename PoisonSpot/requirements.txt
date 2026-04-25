@@ -1,0 +1,19 @@
+# Core ML & Security
+adversarial-robustness-toolbox==1.18.1
+captum==0.7.0
+torch
+torchvision
+tensorflow
+
+# Data Science Stack (Loosened to allow 3.13 compatibility)
+scipy
+scikit-learn
+scikit-image>=0.23.0
+matplotlib
+Pillow
+PyYAML
+tqdm
+opencv-python
+
+# Specialized Models/Tools
+pytorch_pretrained_vit==0.0.7

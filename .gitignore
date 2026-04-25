@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Virtual environment specific
+.venv/
+venv1/
+
+# Data & datasets
+*.zip
+data/
+datasets/
+
+# Model checkpoints and saved states
+*.pth
+*.pt
+*.pkl
+*.pickle
+checkpoints/
+saved_models/
+checkpoint*
+temp_folder/
+results/
+logs/
+*.csv
+*.json
+runs/
+
+# Streamlit
+.streamlit/
+config.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
